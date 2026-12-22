@@ -90,8 +90,8 @@
     {
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
       "mode": "100644",
-      "bytes": 1156,
-      "sha256": "e2e519e92c997bd0a8bbcd1d8bb52e8524dba43ec1d105396be646b082168302",
+      "bytes": 1183,
+      "sha256": "9aad48e08eac5ce54fd35b1992b1d28d80ba828390cbbdb4eecb073ebb888ab4",
       "role": "repository-automation-or-community"
     },
     {
@@ -167,8 +167,8 @@
     {
       "path": "CONTRIBUTING.md",
       "mode": "100644",
-      "bytes": 13054,
-      "sha256": "470ee23a336b44300e71fefaafc067143cb675ebe53b9aec11508e1003746478",
+      "bytes": 12992,
+      "sha256": "48154e5063814a5c2fcc2ae5d2dc1683a276b680c1359487e40b7fc3b0934585",
       "role": "documentation"
     },
     {
@@ -3464,8 +3464,8 @@
     {
       "path": "docs/frozen-source-identifiers.md",
       "mode": "100644",
-      "bytes": 11915,
-      "sha256": "88c3f3438d50692450600aad7a96c41eb4b3920213bcde1cf7cba7629c1114d9",
+      "bytes": 11873,
+      "sha256": "786e4e66d59efb433fda9f107bf06687e8282167179d8be4749f0fd37547e519",
       "role": "documentation"
     },
     {
@@ -4255,8 +4255,8 @@
     {
       "path": "spikes/zkvm-wrap/identity/README.md",
       "mode": "100644",
-      "bytes": 3743,
-      "sha256": "481237b6b861e8e20c3ae97fb9c96ddc3c25add566c64bf76fc4394caf0ce326",
+      "bytes": 3725,
+      "sha256": "0f7bf490a445e3bda639d3849fb6b1a9548986d1bec2b35d7734dbc995185032",
       "role": "documentation"
     },
     {

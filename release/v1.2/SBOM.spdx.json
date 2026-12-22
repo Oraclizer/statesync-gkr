@@ -3,9 +3,9 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "StateSync-GKR v1.2.1 BSL source distribution SBOM",
-  "documentNamespace": "https://oraclizer.io/spdx/statesync-gkr-v1.2/b994ec0d01a0fa9b8008c6524fcf419915e1ccd47db4533c6f003e3dcc637acd",
+  "documentNamespace": "https://oraclizer.io/spdx/statesync-gkr-v1.2/4e40ac952ce6295988842a574a9a5dc8b6fcb843ea498bb9d93f8d7f52df2b0c",
   "creationInfo": {
-    "created": "2026-12-22T21:12:53Z",
+    "created": "2026-12-22T21:48:52Z",
     "creators": [
       "Tool: statesync-gkr-release-packager-v1"
     ],
@@ -27,7 +27,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "b994ec0d01a0fa9b8008c6524fcf419915e1ccd47db4533c6f003e3dcc637acd"
+          "checksumValue": "4e40ac952ce6295988842a574a9a5dc8b6fcb843ea498bb9d93f8d7f52df2b0c"
         }
       ],
       "comment": "Deterministic repository source archive candidate."
@@ -2168,7 +2168,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "e2e519e92c997bd0a8bbcd1d8bb52e8524dba43ec1d105396be646b082168302"
+          "checksumValue": "9aad48e08eac5ce54fd35b1992b1d28d80ba828390cbbdb4eecb073ebb888ab4"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -2344,7 +2344,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "470ee23a336b44300e71fefaafc067143cb675ebe53b9aec11508e1003746478"
+          "checksumValue": "48154e5063814a5c2fcc2ae5d2dc1683a276b680c1359487e40b7fc3b0934585"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -9880,7 +9880,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "88c3f3438d50692450600aad7a96c41eb4b3920213bcde1cf7cba7629c1114d9"
+          "checksumValue": "786e4e66d59efb433fda9f107bf06687e8282167179d8be4749f0fd37547e519"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -11416,7 +11416,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "88c2d2a6d35c2038d73ea5833f31f6399e4d4e929967a7b4334daff38b0725bf"
+          "checksumValue": "9470c8a410a255d7e607f55fd638d37f3c7efdb0f8275bafdb3448d6bd0c9108"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -11704,7 +11704,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "481237b6b861e8e20c3ae97fb9c96ddc3c25add566c64bf76fc4394caf0ce326"
+          "checksumValue": "0f7bf490a445e3bda639d3849fb6b1a9548986d1bec2b35d7734dbc995185032"
         }
       ],
       "licenseConcluded": "NOASSERTION",

@@ -53,9 +53,8 @@ introduces the protocol the engine implements.
   a public security issue.
 - Open an issue before a large API, proof-system, encoding, dependency, or
   architecture change.
-- Do not include private code, credentials, personal data, private repository
-  coordinates, generated work attribution, or material you do not have the
-  right to submit.
+- Do not include private code, credentials, personal data, or material you do
+  not have the right to submit.
 
 ## Development checks
 

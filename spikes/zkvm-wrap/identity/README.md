@@ -72,5 +72,5 @@ they do not claim to rerun the controlled build.
 Protected development labels are historical, non-sensitive, non-endorsing,
 non-authorizing, and forbidden in new source. See
 [`../../../docs/frozen-source-identifiers.md`](../../../docs/frozen-source-identifiers.md).
-Credentials, personal information, private paths, work attribution, and
-operational secrets have no exception.
+Credentials, personal information, private paths, and operational secrets have
+no exception.

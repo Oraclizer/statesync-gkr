@@ -22,8 +22,9 @@ complete change.
 
 ## Security and provenance
 
-- [ ] No credentials, personal data, private paths, private repository
-      coordinates, work attribution, raw logs, caches, or restricted material.
+- [ ] No credentials, personal data, private paths, raw logs, caches, or
+      restricted material.
+- [ ] I am responsible for every line of this change, whatever tools I used.
 - [ ] Generated files and evidence identify their source and deterministic
       regeneration path.
 - [ ] I have the right to submit this contribution under the repository
