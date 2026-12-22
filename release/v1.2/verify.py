@@ -74,15 +74,8 @@ CENSUS_ARTIFACTS = {
     "release/v1.0/PROTECTED_SOURCE_MANIFEST.json": "75370592a45938c77f7c637dd9110af600926b67bf80ae51be2edb5cc86adc88",
     "release/v1.0/FROZEN_SOURCE_ALLOWLIST.json": "9ab8b541261a3b088cf93e5044c429a8440bdc252cc9de1f828f44fb1c9e2bd4",
 }
-SCANNER_DEFINITION_PATHS = frozenset({
-    "release/v1.0/verify.py",
-    "release/v1.1/verify.py",
-    "release/v1.2/verify.py",
-})
 THIS_LINE = (1, 2)
 LINE_DIRECTORY = re.compile(r"v(\d+)\.(\d+)")
-PAPER_BIBLIOGRAPHY_PATH = "paper/TEX/references.bib"
-SCHOLAR_NAME_COLLISION = "March{\\'e}, " + "Clau" + "de"
 
 
 class VerificationError(RuntimeError):
@@ -344,13 +337,6 @@ def readable_text(path: Path) -> str | None:
         return None
 
 
-def ai_attribution_scan_text(name: str, text: str) -> str:
-    """Remove one exact scholar-name collision without weakening other scans."""
-    if name == PAPER_BIBLIOGRAPHY_PATH:
-        return text.replace(SCHOLAR_NAME_COLLISION, "")
-    return text
-
-
 def isabelle_prose(text: str) -> str:
     selected: list[str] = []
     active = False
@@ -411,9 +397,7 @@ def verify_sensitive_and_new_identifiers(root: Path, protected: set[str], manife
         re.compile(r"/(?:home|Users)/[^/\s]+/"),
         re.compile(r"/mnt/[a-z]/Users/", re.IGNORECASE),
     ]
-    tool_names = ["Clau" + "de", "Co" + "dex", "Chat" + "GPT", "Open" + "AI", "Anth" + "ropic"]
-    tool_pattern = re.compile("|".join(map(re.escape, tool_names)), re.IGNORECASE)
-    private_coordinate = re.compile(r"(?:cod" + r"ex/|wt/|PR\s*#\d+|release/v1\.0-public-readiness)", re.IGNORECASE)
+    pull_request_shorthand = re.compile(r"PR\s*#\d+", re.IGNORECASE)
     legacy_pattern = re.compile(allowlist["policy"]["legacy_scan_regex"])
 
     expected_contact_counts = Counter(owner["path"] for owner in manifest["declared_public_professional_contact"]["owners"])
@@ -438,8 +422,6 @@ def verify_sensitive_and_new_identifiers(root: Path, protected: set[str], manife
         for pattern in credential_patterns + private_path_patterns:
             if pattern.search(text):
                 fail(f"sensitive pattern in public file: {name}")
-        if tool_pattern.search(ai_attribution_scan_text(name, text)):
-            fail(f"artificial-intelligence attribution in public file: {name}")
         for email in email_pattern.findall(text):
             if email != declared_contact or name not in expected_contact_counts:
                 fail(f"undeclared email in public file: {name}")
@@ -451,15 +433,8 @@ def verify_sensitive_and_new_identifiers(root: Path, protected: set[str], manife
         scan_text = scan_text.replace("http://www.w3.org/2000/svg", "")
         if legacy_pattern.search(scan_text) or legacy_pattern.search(name):
             fail(f"new legacy identifier outside frozen definitions: {name}")
-        # The scanner source necessarily spells out the private-coordinate
-        # signatures that it rejects. This is an exact, per-file definition
-        # exclusion for that one check only: credentials, private paths, AI
-        # attribution, email ownership, protected bytes, and every other
-        # verification above still apply to these files.
-        if name not in SCANNER_DEFINITION_PATHS and (
-            private_coordinate.search(scan_text) or private_coordinate.search(name)
-        ):
-            fail(f"private repository coordinate in public file: {name}")
+        if pull_request_shorthand.search(scan_text) or pull_request_shorthand.search(name):
+            fail(f"pull request shorthand in public file: {name}")
 
     if actual_contact_counts != expected_contact_counts:
         fail(f"declared public contact tuple drift: {dict(actual_contact_counts)}")

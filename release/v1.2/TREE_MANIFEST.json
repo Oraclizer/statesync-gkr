@@ -6,7 +6,7 @@
     "git_tree": "BOUND_BY_GIT_TAG",
     "history_mode": "CLEAN_SOURCE_ARCHIVE_WITH_FULL_TREE_MANIFEST",
     "protected_manifest_sha256": "7447ba9d07e71d8b66f426940e012a3a29fbfc30eebef43ff36131782930ec33",
-    "source_manifest_sha256": "874c5d93e70f1efc3537adbc4a037eb23d24d2396d311e1f5aeac314ee2d8a0f"
+    "source_manifest_sha256": "88c2d2a6d35c2038d73ea5833f31f6399e4d4e929967a7b4334daff38b0725bf"
   },
   "self_exclusion": "release/v1.2/TREE_MANIFEST.json",
   "path_count": 1016,
@@ -141,8 +141,8 @@
     {
       "path": "CONTRIBUTING.md",
       "mode": "100644",
-      "bytes": 13233,
-      "sha256": "7926801a2be78ceef391e35101292f4214811800c8e19b797bddb8ba1cc18cf0",
+      "bytes": 13054,
+      "sha256": "470ee23a336b44300e71fefaafc067143cb675ebe53b9aec11508e1003746478",
       "role": "documentation"
     },
     {
@@ -582,8 +582,8 @@
     {
       "path": "benches/controlled-cpu-2026-10-06-supplement/data.py",
       "mode": "100644",
-      "bytes": 30930,
-      "sha256": "d42e8b86ffa88b4da230e4bd392ad94eb40ab1acab1fee7398b7ea6d2bb677a0",
+      "bytes": 30879,
+      "sha256": "288bfeb40acae0536452103c19338b8067090005dd4ec68eb1b2ebb8f0c7f165",
       "role": "repository-source-or-metadata"
     },
     {
@@ -4048,7 +4048,7 @@
       "path": "release/v1.2/ATTACHMENTS.json",
       "mode": "100644",
       "bytes": 5707,
-      "sha256": "37c1417643b72ab29b2dcf3cea547c7a5668f90dd6df979801ffdbeb788ecfcc",
+      "sha256": "a89be249975749ef102e27d8dfeb7759caf680545a6f0bd16cb4996511e2e93b",
       "role": "release-evidence-or-tooling"
     },
     {
@@ -4090,7 +4090,7 @@
       "path": "release/v1.2/PROVENANCE.intoto.jsonl",
       "mode": "100644",
       "bytes": 5181,
-      "sha256": "1baee322a5998b1af57532a8acd1866cfd53aee892619487dd94cad662731b5d",
+      "sha256": "fde5f3470c8d8e31f15bb6f88c8e25c746b3118693fe73be151e7f7a8bb11c08",
       "role": "release-evidence-or-tooling"
     },
     {
@@ -4110,8 +4110,8 @@
     {
       "path": "release/v1.2/RELEASE_NOTES.md",
       "mode": "100644",
-      "bytes": 8897,
-      "sha256": "93786f9b09127fd64516c11c9f44c8705febc80d452eebec20a5aefcaccaa140",
+      "bytes": 8795,
+      "sha256": "75e05341e4609e49e91416f7d9ca1fd03e5cbbb6ed4dba55568a80247293d900",
       "role": "release-evidence-or-tooling"
     },
     {
@@ -4125,21 +4125,21 @@
       "path": "release/v1.2/SBOM.spdx.json",
       "mode": "100644",
       "bytes": 820900,
-      "sha256": "9651a62784c0a2cebacf6169ea604e1985fdde40c45dd86715f5fcf44f1fb9a4",
+      "sha256": "21ff5c6141008113aad98deeae3b104fc7b67ff4097ffc54372ace3ec0f21c49",
       "role": "release-evidence-or-tooling"
     },
     {
       "path": "release/v1.2/SHA256SUMS",
       "mode": "100644",
       "bytes": 1711,
-      "sha256": "775e216ad0ba4ac100c27a5e0c188c7dc60f36ec4013843f1ca4d81e0228e4a4",
+      "sha256": "5a9358cbc5d3b41409af4ac7bfe6579cb459410b1782bce801b606957c11d55d",
       "role": "release-evidence-or-tooling"
     },
     {
       "path": "release/v1.2/SOURCE_MANIFEST.json",
       "mode": "100644",
       "bytes": 279457,
-      "sha256": "874c5d93e70f1efc3537adbc4a037eb23d24d2396d311e1f5aeac314ee2d8a0f",
+      "sha256": "88c2d2a6d35c2038d73ea5833f31f6399e4d4e929967a7b4334daff38b0725bf",
       "role": "release-evidence-or-tooling"
     },
     {
@@ -4187,8 +4187,8 @@
     {
       "path": "release/v1.2/test_verify_mode_policy.py",
       "mode": "100644",
-      "bytes": 2099,
-      "sha256": "e1b2c136af80c5e54a325d0596d7be757c0d06e994d77ca97464d236356472df",
+      "bytes": 1474,
+      "sha256": "bf8da3faae3a1f01945ff98b4ee9e56a6b1dfae3089a67fb7cb9768d5f82cf6f",
       "role": "release-evidence-or-tooling"
     },
     {
@@ -4201,8 +4201,8 @@
     {
       "path": "release/v1.2/verify.py",
       "mode": "100644",
-      "bytes": 36764,
-      "sha256": "6eba16908d0e41df37aeab88415435d5e5e943f3587006f8b1aaaf73b20b2d38",
+      "bytes": 35470,
+      "sha256": "80e0741bc8f5d4c84484fe505bc4824a8fd67d4b602842a8024dc63b47f419ef",
       "role": "release-evidence-or-tooling"
     },
     {

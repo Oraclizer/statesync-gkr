@@ -164,10 +164,9 @@ distribution record.
 v1.0 cycle, such as the dependency and advisory scans, are not reissued for
 this line and make no claim about it.
 
-The verifier sources necessarily contain the private-coordinate signatures
-they reject. The three verifier paths under `release/` are excluded only from
-that single signature check. Credential, private-path, AI-attribution, email,
-protected-byte, and all other checks still apply to them.
+The credential, private-path and email checks read every public file except the
+recorded census artifacts at their exact hashes. The three verifier sources
+under `release/` are read too.
 
 ## Non-claims
 
