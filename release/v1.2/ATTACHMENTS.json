@@ -9,8 +9,8 @@
       "asset_name": "statesync-gkr-v1.2-source.tar.gz",
       "media_type": "application/gzip",
       "role": "deterministic-source-archive",
-      "bytes": 43383545,
-      "sha256": "b994ec0d01a0fa9b8008c6524fcf419915e1ccd47db4533c6f003e3dcc637acd",
+      "bytes": 43383493,
+      "sha256": "4e40ac952ce6295988842a574a9a5dc8b6fcb843ea498bb9d93f8d7f52df2b0c",
       "status": "PREPARED_RELEASE_ASSET"
     },
     {
@@ -99,7 +99,7 @@
       "media_type": "application/spdx+json",
       "role": "sbom",
       "bytes": 820900,
-      "sha256": "21ff5c6141008113aad98deeae3b104fc7b67ff4097ffc54372ace3ec0f21c49",
+      "sha256": "de5b864e22c9459a796f3085c192d7cf5e67db3f758151849548a5cea2dd5c78",
       "status": "PREPARED_RELEASE_ASSET",
       "tracked_source_path": "release/v1.2/SBOM.spdx.json"
     },
@@ -108,7 +108,7 @@
       "media_type": "application/jsonl",
       "role": "provenance",
       "bytes": 5181,
-      "sha256": "fde5f3470c8d8e31f15bb6f88c8e25c746b3118693fe73be151e7f7a8bb11c08",
+      "sha256": "f38cc2babc0f9ded2465648246f2169635fd601b5491ea3de453bbe591dde579",
       "status": "PREPARED_RELEASE_ASSET",
       "tracked_source_path": "release/v1.2/PROVENANCE.intoto.jsonl"
     },

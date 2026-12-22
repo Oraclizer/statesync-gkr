@@ -172,10 +172,10 @@ v1.2 allowlist enrolls them, so each of their occurrences is fixed like every
 other legacy label above. They are historical development annotations with the
 same meaning and the same restrictions, and reuse in new source is forbidden.
 
-Credentials, private keys, personal information, private machine paths,
-artificial-intelligence work attribution, and operational secrets have no
-exception. The only declared public professional contact is the exact author
-and vulnerability-reporting tuple recorded in the protected manifest.
+Credentials, private keys, personal information, private machine paths, and
+operational secrets have no exception. The only declared public professional
+contact is the exact author and vulnerability-reporting tuple recorded in the
+protected manifest.
 
 ## Verification boundary
 
