@@ -167,8 +167,8 @@
     {
       "path": "CONTRIBUTING.md",
       "mode": "100644",
-      "bytes": 13233,
-      "sha256": "7926801a2be78ceef391e35101292f4214811800c8e19b797bddb8ba1cc18cf0",
+      "bytes": 13054,
+      "sha256": "470ee23a336b44300e71fefaafc067143cb675ebe53b9aec11508e1003746478",
       "role": "documentation"
     },
     {
@@ -608,8 +608,8 @@
     {
       "path": "benches/controlled-cpu-2026-10-06-supplement/data.py",
       "mode": "100644",
-      "bytes": 30930,
-      "sha256": "d42e8b86ffa88b4da230e4bd392ad94eb40ab1acab1fee7398b7ea6d2bb677a0",
+      "bytes": 30879,
+      "sha256": "288bfeb40acae0536452103c19338b8067090005dd4ec68eb1b2ebb8f0c7f165",
       "role": "repository-source-or-metadata"
     },
     {
@@ -4122,8 +4122,8 @@
     {
       "path": "release/v1.2/RELEASE_NOTES.md",
       "mode": "100644",
-      "bytes": 8897,
-      "sha256": "93786f9b09127fd64516c11c9f44c8705febc80d452eebec20a5aefcaccaa140",
+      "bytes": 8795,
+      "sha256": "75e05341e4609e49e91416f7d9ca1fd03e5cbbb6ed4dba55568a80247293d900",
       "role": "release-evidence-or-tooling"
     },
     {
@@ -4178,8 +4178,8 @@
     {
       "path": "release/v1.2/test_verify_mode_policy.py",
       "mode": "100644",
-      "bytes": 2099,
-      "sha256": "e1b2c136af80c5e54a325d0596d7be757c0d06e994d77ca97464d236356472df",
+      "bytes": 1474,
+      "sha256": "bf8da3faae3a1f01945ff98b4ee9e56a6b1dfae3089a67fb7cb9768d5f82cf6f",
       "role": "release-evidence-or-tooling"
     },
     {
@@ -4192,8 +4192,8 @@
     {
       "path": "release/v1.2/verify.py",
       "mode": "100644",
-      "bytes": 36764,
-      "sha256": "6eba16908d0e41df37aeab88415435d5e5e943f3587006f8b1aaaf73b20b2d38",
+      "bytes": 35470,
+      "sha256": "80e0741bc8f5d4c84484fe505bc4824a8fd67d4b602842a8024dc63b47f419ef",
       "role": "release-evidence-or-tooling"
     },
     {

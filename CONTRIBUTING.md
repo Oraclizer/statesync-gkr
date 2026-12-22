@@ -169,16 +169,12 @@ produced a circuit that verified. Add a domain check and a negative test.
 - English only, including comments and test names.
 - One logical change per pull request. Do not mix a fix with unrelated
   formatting.
-- Branch names describe the change (`fix/compiler-domain-check`), not the
-  tool or person that produced it.
-- Do not add trailers or generated-by attribution for authoring tools.
+- Branch names describe the change, for example `fix/compiler-domain-check`.
+- You are responsible for every line that you submit, whatever tools you used.
 - In tracked files (comments and documents alike), refer to a pull request
-  as `pull request 42`, not with the number-sign shorthand. The
-  public-surface scanner rejects the shorthand form together with other
-  internal-coordinate patterns, and reports the exact file, line, and token
-  when something matches. If a legitimate technical term collides with a
-  pattern, say so in the pull request so the allowlist can learn it
-  explicitly.
+  as `pull request 42`, not with the number-sign shorthand. The required check
+  rejects the shorthand form and names the file. If a legitimate technical term
+  collides with a check, say so in the pull request.
 
 ## Frozen proof-bound source
 

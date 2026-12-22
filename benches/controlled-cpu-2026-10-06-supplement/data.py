@@ -325,8 +325,8 @@ def snapshot_provenance(snapshot: Path | None, bootstrap: Path | None, plan: dic
             target = output / "figures" / source.name
             target.parent.mkdir(parents=True, exist_ok=True)
             data = source.read_bytes()
-            if any(token in data for token in (b"C:" + b"/" + b"Users/", b"C:" + bytes([92]) + b"Users" + bytes([92]), b"/" + b"home/", b"ip-172-", b"Co" + b"dex", b"GP" + b"T-")):
-                raise ValueError("private or tool-attribution PNG metadata")
+            if any(token in data for token in (b"C:" + b"/" + b"Users/", b"C:" + bytes([92]) + b"Users" + bytes([92]), b"/" + b"home/", b"ip-172-")):
+                raise ValueError("private PNG metadata")
             shutil.copyfile(source, target)
             result["figures"].append({"file": "figures/" + source.name, "sha256": sha(data), "bytes": len(data), "copy": "original inspected PNG bytes; no rerender"})
     safe_text(json.dumps(result).encode())
