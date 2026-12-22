@@ -6,7 +6,7 @@
     "git_tree": "BOUND_BY_GIT_TAG",
     "history_mode": "CLEAN_SOURCE_ARCHIVE_WITH_FULL_TREE_MANIFEST",
     "protected_manifest_sha256": "7447ba9d07e71d8b66f426940e012a3a29fbfc30eebef43ff36131782930ec33",
-    "source_manifest_sha256": "06e41eb2bfaa5303baf0b1ac2253ef34837437c6675dc3dcf9f7d0d9aaf0a7c8"
+    "source_manifest_sha256": "874c5d93e70f1efc3537adbc4a037eb23d24d2396d311e1f5aeac314ee2d8a0f"
   },
   "self_exclusion": "release/v1.2/TREE_MANIFEST.json",
   "path_count": 1016,
@@ -79,7 +79,7 @@
       "path": ".github/workflows/ci.yml",
       "mode": "100644",
       "bytes": 8267,
-      "sha256": "0dc8c10a09dc04cadf0f8ec624a01c58bbb8bc110f5a04231527e8b992d43d53",
+      "sha256": "29128dd4f9ef7b8c1ca1bdf3d503444c9f587baeba41e3c346459d14b9ea122b",
       "role": "repository-automation-or-community"
     },
     {
@@ -4048,7 +4048,7 @@
       "path": "release/v1.2/ATTACHMENTS.json",
       "mode": "100644",
       "bytes": 5707,
-      "sha256": "d99acd2a2ae4cb0c4e70cac1334f68de30a9820b80d31831d217e92b09349240",
+      "sha256": "37c1417643b72ab29b2dcf3cea547c7a5668f90dd6df979801ffdbeb788ecfcc",
       "role": "release-evidence-or-tooling"
     },
     {
@@ -4090,7 +4090,7 @@
       "path": "release/v1.2/PROVENANCE.intoto.jsonl",
       "mode": "100644",
       "bytes": 5181,
-      "sha256": "e3192d1bc79203643b06612f43dee0c43784ab2bbcc8eb275d1aeb8769cf17fb",
+      "sha256": "1baee322a5998b1af57532a8acd1866cfd53aee892619487dd94cad662731b5d",
       "role": "release-evidence-or-tooling"
     },
     {
@@ -4125,21 +4125,21 @@
       "path": "release/v1.2/SBOM.spdx.json",
       "mode": "100644",
       "bytes": 820900,
-      "sha256": "01bb907c0c9e256a3834b97e7bb7a7b4dcb7837070e1f56c71d20cf0ec4e8545",
+      "sha256": "9651a62784c0a2cebacf6169ea604e1985fdde40c45dd86715f5fcf44f1fb9a4",
       "role": "release-evidence-or-tooling"
     },
     {
       "path": "release/v1.2/SHA256SUMS",
       "mode": "100644",
       "bytes": 1711,
-      "sha256": "279d613feebafb766606928f7939f173758fedcc3cca3c8d54cf54d2477c08bf",
+      "sha256": "775e216ad0ba4ac100c27a5e0c188c7dc60f36ec4013843f1ca4d81e0228e4a4",
       "role": "release-evidence-or-tooling"
     },
     {
       "path": "release/v1.2/SOURCE_MANIFEST.json",
       "mode": "100644",
       "bytes": 279457,
-      "sha256": "06e41eb2bfaa5303baf0b1ac2253ef34837437c6675dc3dcf9f7d0d9aaf0a7c8",
+      "sha256": "874c5d93e70f1efc3537adbc4a037eb23d24d2396d311e1f5aeac314ee2d8a0f",
       "role": "release-evidence-or-tooling"
     },
     {

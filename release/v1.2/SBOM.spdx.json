@@ -3,9 +3,9 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "StateSync-GKR v1.2.1 BSL source distribution SBOM",
-  "documentNamespace": "https://oraclizer.io/spdx/statesync-gkr-v1.2/bcec714a1dfb3098b111cbce0da18abc6f1cd4bc75bcafc584bf5492ed1fe18b",
+  "documentNamespace": "https://oraclizer.io/spdx/statesync-gkr-v1.2/4ee1750f90d5285599cef37dfbdbf695b64ce7f74ce658e1a830fe78cf6f92c9",
   "creationInfo": {
-    "created": "2026-11-09T10:47:02Z",
+    "created": "2026-12-22T14:53:07Z",
     "creators": [
       "Tool: statesync-gkr-release-packager-v1"
     ],
@@ -27,7 +27,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "bcec714a1dfb3098b111cbce0da18abc6f1cd4bc75bcafc584bf5492ed1fe18b"
+          "checksumValue": "4ee1750f90d5285599cef37dfbdbf695b64ce7f74ce658e1a830fe78cf6f92c9"
         }
       ],
       "comment": "Deterministic repository source archive candidate."
@@ -2200,7 +2200,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "0dc8c10a09dc04cadf0f8ec624a01c58bbb8bc110f5a04231527e8b992d43d53"
+          "checksumValue": "29128dd4f9ef7b8c1ca1bdf3d503444c9f587baeba41e3c346459d14b9ea122b"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -11416,7 +11416,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "06e41eb2bfaa5303baf0b1ac2253ef34837437c6675dc3dcf9f7d0d9aaf0a7c8"
+          "checksumValue": "874c5d93e70f1efc3537adbc4a037eb23d24d2396d311e1f5aeac314ee2d8a0f"
         }
       ],
       "licenseConcluded": "NOASSERTION",
